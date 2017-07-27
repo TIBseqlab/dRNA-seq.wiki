@@ -1,0 +1,1 @@
+dRNA-seq （differencial RNA sequencing）是一种能够区分初始转录本和加工过的转录本，并对初始转录本进行测序的RNA-seq技术，主要用来更加准确更加全面地鉴定转录起始位点、转录调控元件、non-coding RNA等对于分析目的菌种代谢调控具有指导作用.
